@@ -81,3 +81,9 @@ Concepts
  Project Impact 
 
 The Smart Pen & Pad promotes inclusive and technology-driven education by helping children overcome handwriting challenges. The integration of intelligent hardware with a web platform enables continuous monitoring, adaptive learning, and measurable skill improvement.
+
+
+
+
+<img width="705" height="993" alt="Screenshot 2026-01-20 190733" src="https://github.com/user-attachments/assets/12d243b7-4ff7-4bff-8d2f-808d9f100f1a" />
+
