@@ -85,5 +85,21 @@ The Smart Pen & Pad promotes inclusive and technology-driven education by helpin
 
 
 
-<img width="705" height="993" alt="Screenshot 2026-01-20 190733" src="https://github.com/user-attachments/assets/12d243b7-4ff7-4bff-8d2f-808d9f100f1a" />
+<img width="3000" height="3000" alt="image" src="https://github.com/user-attachments/assets/653d2724-644b-4b6d-9dcf-3814b4dc752f" />
+
+
+
+
+<img width="3526" height="2160" alt="image" src="https://github.com/user-attachments/assets/e9872f86-33d6-4cf2-bede-50e288de394b" />
+
+
+
+
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/c7f08167-89ba-4ad8-a987-db62df4b4575" />
+
+
+
+
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/f21e6033-344c-472d-a301-05c9aad00a8c" />
 
